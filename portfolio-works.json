@@ -1,0 +1,68 @@
+[
+    {
+        "id": 11,
+        "title": "Front-End",
+        "category": "E-commerce Platform",
+        "image": "img/FrontEndcarddimostrativa.jpg",
+        "description": "Una piattaforma e-commerce moderna e reattiva sviluppata con React e Next.js. Include funzionalità di carrello, pagamento e gestione ordini.",
+        "technologies": ["React", "Next.js", "Tailwind CSS", "Stripe"],
+        "client": "Fashion Retailer",
+        "year": "2025",
+        "link": "Front-End.php"
+    },
+    {
+        "id": 12,
+        "title": "Back-End",
+        "category": "API Management System",
+        "image": "img/backendcarddimostrativa.jpg",
+        "description": "Sistema di gestione API con autenticazione JWT, rate limiting e documentazione automatica. Sviluppato con Node.js e Express.",
+        "technologies": ["Node.js", "Express", "MongoDB", "JWT"],
+        "client": "Tech Solutions Inc.",
+        "year": "2025",
+        "link": "Back-End.php"
+    },
+    {
+        "id": 13,
+        "title": "Job Exchange Platform",
+        "category": "Full-Stack",
+        "image": "img/scambiodilavoricarddimostrativa.jpg",
+        "description": "Piattaforma per lo scambio di opportunità lavorative tra professionisti IT. Include matching algorithm e sistema di messaggistica.",
+        "technologies": ["Vue.js", "Laravel", "MySQL", "WebSocket"],
+        "client": "IT Professionals Network",
+        "year": "2025",
+        "link": "exchange-of-job.php"
+    },
+    {
+        "id": 14,
+        "title": "Design",
+        "category": "Design System",
+        "image": "img/graficocarddimostrativa.jpg",
+        "description": "Sistema di design completo con componenti riutilizzabili e documentazione. Implementato con Storybook e Figma.",
+        "technologies": ["Figma", "Storybook", "SCSS", "JavaScript"],
+        "client": "Design Agency",
+        "year": "2025",
+        "link": "design-innovation.php"
+    },
+    {
+        "id": 15,
+        "title": "Support Portal",
+        "category": "Full-Stack",
+        "image": "img/congressicarddimostratica.jpg",
+        "description": "Portale di supporto con ticket system, knowledge base e chat in tempo reale. Integrato con CRM e sistema di analytics.",
+        "technologies": ["React", "Node.js", "Socket.io", "PostgreSQL"],
+        "client": "Customer Support Solutions",
+        "year": "2025",
+        "link": "we-are-here-for-you.php"
+    },
+    {
+        "id": 16,
+        "title": "3D Visualization Platform",
+        "category": "Front-End",
+        "image": "img/3Dcarddimostrativa.jpg",
+        "description": "Piattaforma di visualizzazione 3D per presentazioni aziendali. Include rendering real-time e interazioni touch.",
+        "technologies": ["Three.js", "WebGL", "React", "GSAP"],
+        "client": "3D Solutions China",
+        "year": "2025",
+        "link": "Discovering-China-3D.php"
+    }
+] 
